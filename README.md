@@ -52,8 +52,8 @@ This project demonstrates call masking functionality using the 8x8 Voice API. Wh
   
   1. Clone the repository:
      ```bash
-     git clone https://github.com/harrism04/voice_callmasking_demo.git
-     cd voice_callmasking_demo
+     git clone https://github.com/8x8/cpaas_voice_call_masking
+     cd cpaas_voice_call_masking
      ```
 
   2. Set up environment variables:
